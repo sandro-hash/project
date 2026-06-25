@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Annesie Whites</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="head">
+        <div class="top">
+            <ul>
+                <li><a href="">Free Shipping Worldwide <i class="fa-solid fa-face-smile"></i> </a></li>
+                <li><a href="">Free Shipping Worldwide <i class="fa-solid fa-face-smile"></i> </a></li>
+                <li><a href="">Free Shipping Worldwide <i class="fa-solid fa-face-smile"></i> </a></li>
+                <li><a href="">Free Shipping Worldwide <i class="fa-solid fa-face-smile"></i> </a></li>
+                <li><a href="">Free Shipping Worldwide <i class="fa-solid fa-face-smile"></i> </a></li>
+                <li><a href="">Free Shipping Worldwide <i class="fa-solid fa-face-smile"></i> </a></li>
+                <li><a href="">Free Shipping Worldwide <i class="fa-solid fa-face-smile"></i> </a></li>
+                <li><a href="">Free Shipping Worldwide <i class="fa-solid fa-face-smile"></i> </a></li>
+                <li><a href="">Free Shipping Worldwide <i class="fa-solid fa-face-smile"></i> </a></li>
+                <li><a href="">Free Shipping Worldwide <i class="fa-solid fa-face-smile"></i> </a></li>
+                <li><a href="">Free Shipping Worldwide <i class="fa-solid fa-face-smile"></i> </a></li>
+                <li><a href="">Free Shipping Worldwide <i class="fa-solid fa-face-smile"></i> </a></li>
+                <li><a href="">Free Shipping Worldwide <i class="fa-solid fa-face-smile"></i> </a></li>
+            </ul>
+        </div>
+        <div class="bottom">
+            <div class="left">
+                <ul>
+                    <li><a href="shop.html">Shop All</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="mid">
+                <h1><a href="index.html">Annesie Whites</a></h1>
+            </div>
+            <div class="right">
+                <ul>
+                    <li><a href="">Log In</a></li>
+                    <li><a href="checkout.html">Cart(<span class="cart-count">0</span>)</a></li>
+                </ul>
+            </div>
+            <button class="hamburger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </div>
+
+    <div class="checkout">
+        <div class="ch-bread">
+            <a href="index.html">Home</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <a href="shop.html">Shop</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <span>Checkout</span>
+        </div>
+
+        <h1 class="ch-title">Checkout</h1>
+
+        <div class="ch-wrap">
+            <div class="ch-form">
+                <h2>Shipping Information</h2>
+                <form>
+                    <div class="ch-row">
+                        <div class="ch-field">
+                            <input type="text" id="ch-first" required>
+                            <label for="ch-first">First Name *</label>
+                        </div>
+                        <div class="ch-field">
+                            <input type="text" id="ch-last" required>
+                            <label for="ch-last">Last Name *</label>
+                        </div>
+                    </div>
+                    <div class="ch-field">
+                        <input type="email" id="ch-email" required>
+                        <label for="ch-email">Email *</label>
+                    </div>
+                    <div class="ch-field">
+                        <input type="tel" id="ch-phone" required>
+                        <label for="ch-phone">Phone *</label>
+                    </div>
+                    <div class="ch-field">
+                        <input type="text" id="ch-address" required>
+                        <label for="ch-address">Address *</label>
+                    </div>
+                    <div class="ch-row">
+                        <div class="ch-field">
+                            <input type="text" id="ch-city" required>
+                            <label for="ch-city">City *</label>
+                        </div>
+                        <div class="ch-field">
+                            <select id="ch-state">
+                                <option value="">State</option>
+                                <option value="CA">California</option>
+                                <option value="CO">Colorado</option>
+                                <option value="NY">New York</option>
+                                <option value="UT">Utah</option>
+                                <option value="VT">Vermont</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="ch-row">
+                        <div class="ch-field">
+                            <input type="text" id="ch-zip" required>
+                            <label for="ch-zip">ZIP Code *</label>
+                        </div>
+                        <div class="ch-field">
+                            <select id="ch-country">
+                                <option value="">Country</option>
+                                <option value="US">United States</option>
+                                <option value="CA">Canada</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <h2>Payment</h2>
+                    <div class="ch-field">
+                        <input type="text" id="ch-card" required>
+                        <label for="ch-card">Card Number *</label>
+                    </div>
+                    <div class="ch-row">
+                        <div class="ch-field">
+                            <input type="text" id="ch-exp" required placeholder="MM/YY">
+                            <label for="ch-exp">Expiry *</label>
+                        </div>
+                        <div class="ch-field">
+                            <input type="text" id="ch-cvv" required>
+                            <label for="ch-cvv">CVV *</label>
+                        </div>
+                    </div>
+
+                    <button class="ch-place" type="submit">Place Order</button>
+                </form>
+            </div>
+
+            <div class="ch-summary">
+                <h2>Order Summary</h2>
+                <div class="ch-items" id="ch-items">
+                </div>
+                <div class="ch-totals">
+                    <div class="ch-total-row">
+                        <span>Subtotal</span>
+                        <span id="ch-subtotal">$0.00</span>
+                    </div>
+                    <div class="ch-total-row">
+                        <span>Shipping</span>
+                        <span>Free</span>
+                    </div>
+                    <div class="ch-total-row ch-grand">
+                        <span>Total</span>
+                        <span id="ch-total">$0.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="receipt" id="receipt" style="display:none;">
+        <div class="receipt-inner">
+            <div class="receipt-icon">&#10003;</div>
+            <h1>Order Confirmed!</h1>
+            <p class="receipt-msg">Thank you for your purchase. Your order has been placed successfully.</p>
+            <div class="receipt-divider"></div>
+            <div class="receipt-info">
+                <div class="receipt-row">
+                    <span class="receipt-label">Order #</span>
+                    <span class="receipt-value" id="r-order">AW-000001</span>
+                </div>
+                <div class="receipt-row">
+                    <span class="receipt-label">Email</span>
+                    <span class="receipt-value" id="r-email"></span>
+                </div>
+                <div class="receipt-row">
+                    <span class="receipt-label">Shipping to</span>
+                    <span class="receipt-value" id="r-address"></span>
+                </div>
+            </div>
+            <div class="receipt-divider"></div>
+            <h2>Items</h2>
+            <div class="receipt-items" id="r-items"></div>
+            <div class="receipt-divider"></div>
+            <div class="receipt-total">
+                <span>Total Charged</span>
+                <span id="r-total"></span>
+            </div>
+            <button class="receipt-btn" onclick="window.location.href='shop.html'">Continue Shopping</button>
+        </div>
+    </div>
+
+    <div class="yv">
+        <div class="down">
+            <div class="down-top">
+                <div class="down-col logo">
+                    <h2>Annesie Whites</h2>
+                </div>
+                <div class="down-col-contact">
+                    <div class="asd">
+                        <div class="cont">
+                            <p>123-456-7890</p>
+                            <p>info@mysite.com</p>
+                            <br>
+                            <p>500 Terry Francine St.</p>
+                            <p>San Francisco, CA 94158</p>
+                        </div>
+                    </div>
+                    <div class="icons">
+                        <a target="_blank" href="https://www.instagram.com/wix"><i class="fa-brands fa-instagram"></i></a>
+                        <a target="_blank" href="https://www.facebook.com/wix"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a target="_blank" href="https://il.linkedin.com/company/wix-com?trk=public_jobs_topcard_logo"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a target="_blank" href="https://www.youtube.com/user/Wix"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="down-coll links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="accessibility.html">Accessibility Statement</a>
+                    <a href="shipping.html">Shipping Policy</a>
+                    <a href="terms.html">Terms & Conditions</a>
+                    <a href="refund.html">Refund Policy</a>
+                </div>
+            </div>
+            <div class="down-bottom">
+                <p>&copy; 2035 by Annesie Whites. Powered and secured by <a href="#">Wix</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="cart.js"></script>
+<script>
+(function() {
+    var cartItems = (window.getCart ? window.getCart() : []);
+    var container = document.getElementById('ch-items');
+    var subtotal = 0;
+
+    function renderCart() {
+        if (!container) return;
+        subtotal = 0;
+        if (cartItems.length === 0) {
+            container.innerHTML = '<p style="text-align:center;padding:20px;color:#888;">Your cart is empty</p>';
+            document.getElementById('ch-subtotal').textContent = '$0.00';
+            document.getElementById('ch-total').textContent = '$0.00';
+            return;
+        }
+        var html = '';
+        for (var i = 0; i < cartItems.length; i++) {
+            var item = cartItems[i];
+            var lineTotal = (item.price * item.quantity);
+            subtotal += lineTotal;
+            html += '<div class="ch-item" data-id="' + item.id + '">' +
+                (item.image ? '<img src="' + item.image + '" alt="">' : '') +
+                '<div class="ch-item-info">' +
+                '<p class="ch-item-name">' + item.name + '</p>' +
+                '<p class="ch-item-qty">Qty: ' + item.quantity + '</p>' +
+                '<p class="ch-item-unit">$' + item.price.toFixed(2) + ' each</p>' +
+                '<p class="ch-item-price">$' + lineTotal.toFixed(2) + '</p>' +
+                '</div>' +
+                '<button class="ch-remove" title="Remove">&times;</button>' +
+                '</div>';
+        }
+        container.innerHTML = html;
+        document.getElementById('ch-subtotal').textContent = '$' + subtotal.toFixed(2);
+        document.getElementById('ch-total').textContent = '$' + subtotal.toFixed(2);
+    }
+
+    container.addEventListener('click', function(e) {
+        if (e.target.classList.contains('ch-remove')) {
+            var itemEl = e.target.closest('.ch-item');
+            var id = itemEl ? itemEl.getAttribute('data-id') : null;
+            if (id) {
+                if (window.removeFromCart) window.removeFromCart(id);
+                cartItems = window.getCart ? window.getCart() : [];
+                renderCart();
+                if (cartItems.length === 0) {
+                    var placeBtn = document.querySelector('.ch-place');
+                    if (placeBtn) placeBtn.disabled = true;
+                }
+                var nameEl = itemEl ? itemEl.querySelector('.ch-item-name') : null;
+                var name = nameEl ? nameEl.textContent : 'Item';
+                if (window.showNotification) window.showNotification(name + ' removed from cart');
+            }
+        }
+    });
+
+    renderCart();
+
+    document.querySelector('.ch-place')?.addEventListener('click', function(e) {
+        e.preventDefault();
+        var form = document.querySelector('.ch-form form');
+        var first = document.getElementById('ch-first')?.value.trim();
+        var last = document.getElementById('ch-last')?.value.trim();
+        var email = document.getElementById('ch-email')?.value.trim();
+        var address = document.getElementById('ch-address')?.value.trim();
+        var city = document.getElementById('ch-city')?.value.trim();
+        var state = document.getElementById('ch-state')?.value;
+        var zip = document.getElementById('ch-zip')?.value.trim();
+
+        if (!first || !last || !email || !address || !city || !zip) {
+            alert('Please fill in all required fields.');
+            return;
+        }
+
+        document.getElementById('r-email').textContent = email;
+        document.getElementById('r-address').textContent = address + ', ' + city + ', ' + state + ' ' + zip;
+
+        var orderNum = 'AW-' + String(Math.floor(Math.random() * 1000000)).padStart(6, '0');
+        document.getElementById('r-order').textContent = orderNum;
+        document.getElementById('r-total').textContent = '$' + subtotal.toFixed(2);
+
+        var rItems = document.getElementById('r-items');
+        var riHtml = '';
+        for (var i = 0; i < cartItems.length; i++) {
+            var item = cartItems[i];
+            var detail = item.name + ' x' + item.quantity;
+            if (item.quantity > 1) {
+                detail += ' ($' + item.price.toFixed(2) + ' each)';
+            }
+            riHtml += '<div class="receipt-item">' +
+                '<span>' + detail + '</span>' +
+                '<span>$' + (item.price * item.quantity).toFixed(2) + '</span>' +
+                '</div>';
+        }
+        rItems.innerHTML = riHtml;
+
+        document.querySelector('.ch-wrap').style.display = 'none';
+        document.querySelector('.ch-title').style.display = 'none';
+        document.querySelector('.ch-bread').style.display = 'none';
+        document.getElementById('receipt').style.display = 'block';
+        window.scrollTo(0, 0);
+
+        if (window.clearCart) window.clearCart();
+    });
+})();
+</script>
+<script>
+    document.querySelector('.hamburger')?.addEventListener('click', function() {
+        document.querySelector('.left')?.classList.toggle('active');
+        document.querySelector('.right')?.classList.toggle('active');
+        this.querySelector('i').classList.toggle('fa-bars');
+        this.querySelector('i').classList.toggle('fa-xmark');
+    });
+    </script>
+</body>
+</html>
